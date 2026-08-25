@@ -1,7 +1,7 @@
 # Substack publication-spam queue sweep — 2026-08-25
 
-Skill version: v1.1  
-Mode: REPORT-ONLY scheduled  
+Skill version: v1.1
+Mode: REPORT-ONLY scheduled
 Status: DEGRADED — NOT RUN
 
 ## Queue state
